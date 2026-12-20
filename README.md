@@ -1,7 +1,9 @@
-7 years in business and in ai since 2022
+founder of [Douren Systems](https://dourensystems.com) · in online business since 2017
 
-most of my work now runs through an operating system I built that handles ops, sales and support for the companies I work with, 24/7 non stop
+we build and run custom AI systems for private equity firms and established companies across finance, operations, and sales — with fixed phases, explicit governance limits, own-cloud deployment options, and full code handover.
 
-sharing cool stuff you can try
+### public releases & research
+- **[pe-ai-partner-visibility-index](https://github.com/rodrigomcps/pe-ai-partner-visibility-index)** — open CC-BY-4.0 empirical dataset benchmarking how ChatGPT Search, Perplexity, Gemini, Google AI Mode, and Copilot recommend AI implementation partners to private equity operating partners ([live report](https://dourensystems.com/research/pe-ai-partners)).
+- **[douren-mcp-server](https://github.com/rodrigomcps/douren-mcp-server)** — remote Model Context Protocol (MCP) server (`https://dourensystems.com/mcp`) for inspecting Douren Systems capabilities, pricing structure, compliance guardrails, and interactive diagnostic scoping.
 
-**stack:** t3 code · claude · codex · gemini (neon only, I'm not crazy) · open models · python · javascript · typescript · linux
+**stack:** python · typescript · javascript · cloudflare workers & d1 · mcp · linux
